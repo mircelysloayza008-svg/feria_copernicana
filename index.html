@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gran Feria de Emprendimiento Copernicana</title>
+    <style>
+        body {
+            font-family: "Poppins", Arial, sans-serif;
+            margin: 0;
+            /* NUEVO FONDO (ANTES MORADO) */
+            background: linear-gradient(135deg, #0b4f6c, #00a8b5);
+            color: #fff;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: url('https://images.unsplash.com/photo-1506784365847-bbad939e9335?auto=format&fit=crop&w=1200&q=60') center/cover;
+        }
+        header h1 {
+            font-size: 65px;
+            font-family: 'Georgia', serif;
+            font-weight: 900;
+            letter-spacing: 3px;
+            color: #ffffff;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.6);
+        }
+        header h2 {
+            font-size: 26px;
+            font-weight: 400;
+            background: rgba(0,0,0,0.55);
+            padding: 10px 22px;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .section {
+            padding: 50px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.12);
+            padding: 25px;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        .card h3 {
+            font-size: 30px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            line-height: 1.7;
+            font-size: 18px;
+        }
+
+        .img-banner {
+            width: 100%;
+            border-radius: 15px;
+            margin: 20px 0;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(0,0,0,0.4);
+            font-size: 18px;
+        }
+
+        /* Animaciones */
+        .fade-in {
+            animation: fadeIn 1.5s ease forwards;
+            opacity: 0;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .zoom {
+            animation: zoomIn 1.2s ease forwards;
+            opacity: 0;
+        }
+        @keyframes zoomIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        /* Paneles laterales decorativos */
+        .side-deco {
+            position: fixed;
+            top: 0;
+            width: 120px;
+            height: 100%;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(4px);
+            z-index: 1;
+        }
+        .left-deco { left: 0; }
+        .right-deco { right: 0; }
+
+        .side-deco span {
+            display: block;
+            margin: 120px auto;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.3);
+            box-shadow: 0 0 12px rgba(0,0,0,0.3);
+        }
+</style>
+</head>
+<body>
+
+    <!-- DECORACIONES LATERALES -->
+    <div class="side-deco left-deco"><span></span><span></span><span></span></div>
+    <div class="side-deco right-deco"><span></span><span></span><span></span></div>
+
+    <!-- HERO / ENCABEZADO -->
+    <header class="fade-in">
+        <h1>Gran Feria de Emprendimiento Copernicana</h1>
+        <h2>Jueves 4 de diciembre<br>Institución Educativa Nicolás Copérnico</h2>
+    </header>
+
+    <!-- SECCIÓN PRINCIPAL -->
+    <section class="section">
+
+        <div class="card fade-in">
+            <h3>¿Qué es la Feria de Emprendimiento Copernicana?</h3>
+            <p>
+                La Gran Feria de Emprendimiento Copernicana es un evento escolar donde los estudiantes de todos los grados de secundaria presentan sus proyectos, creaciones y talentos en diferentes áreas. Es un espacio para mostrar innovación, creatividad y habilidades que aportan al desarrollo estudiantil.
+            </p>
+        </div>
+
+        <!-- IMAGEN 1 -->
+        <img class="img-banner zoom" src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1200&q=60" alt="Repostería" />
+
+        <div class="card fade-in">
+            <h3>🍰 Exhibición de Repostería</h3>
+            <p>
+                Nuestros estudiantes presentarán una deliciosa variedad de postres artesanales: tortas, cupcakes, galletas, kekes decorados y muchas otras preparaciones hechas con dedicación y técnica. Una experiencia ideal para los amantes del dulce.
+            </p>
+        </div>
+
+        <!-- IMAGEN 2 -->
+        <img class="img-banner zoom" src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=60" alt="Textiles" />
+
+        <div class="card fade-in">
+            <h3>🧵 Exhibición Textil</h3>
+            <p>
+                Los estudiantes mostrarán prendas, bordados, accesorios, tejidos y diseños creados en clase. Esta exposición busca destacar el talento, la creatividad y la dedicación del área textil.
+            </p>
+        </div>
+
+        <!-- IMAGEN 3 -->
+        <img class="img-banner zoom" src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=60" alt="Pasarela" />
+
+        <div class="card fade-in">
+            <h3>👗 Pasarela de Moda Textil</h3>
+            <p>
+                Como parte central del evento, se realizará una pasarela donde los estudiantes modelarán prendas diseñadas y elaboradas por ellos mismos. Será un espectáculo lleno de color, estilo, creatividad y trabajo colaborativo.
+            </p>
+        </div>
+
+        <!-- IMAGEN NUEVA DE COMPUTACIÓN -->
+        <img class="img-banner zoom" 
+             src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=60" 
+             alt="Computación" />
+
+        <!-- *** NUEVA SECCIÓN COMPUTACIÓN *** -->
+        <div class="card fade-in">
+            <h3>💻 Área de Computación</h3>
+            <p>
+                En la zona de computación, los estudiantes presentarán proyectos digitales desarrollados en clase, incluyendo páginas web creadas con HTML, diseños en Visual Studio Code, programas básicos, animaciones y trabajos interactivos.  
+                Esta área demuestra el avance tecnológico y creativo de los alumnos, quienes aplican lógica, diseño y programación para dar vida a proyectos funcionales y visualmente atractivos.
+            </p>
+        </div>
+
+        <div class="card fade-in" style="text-align: center; background: rgba(255,230,0,0.3); color: #000; font-weight: bold;">
+            <h3>🎉 ¡No te lo puedes perder!</h3>
+            <p>Te esperamos para disfrutar, apoyar y celebrar el talento copernicano.</p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        © Feria de Emprendimiento Copernicana - 2025
+    </footer>
+
+</body>
+</html>
